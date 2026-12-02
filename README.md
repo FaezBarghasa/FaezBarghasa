@@ -1,9 +1,34 @@
+<!--
+╔═══════════════════════════════════════════════════════════════════════╗
+║ PROFILE METADATA :: Faez Barghasa (Rust · Deep Learning · Systems)    ║
+╠═══════════════════════════════════════════════════════════════════════╣
+║ HOOK: "I build the SYSTEMS that run AI — from a $50 SBC to the       ║
+║        datacenter. Proven with numbers, not adjectives."              ║
+║ CAPABILITIES:                                                         ║
+║   - Universal machine OS in Rust (r_klipp: 3D printing, PnP, 5-axis)  ║
+║   - Pure-Rust GGUF & QLoRA LLM inference (Oxide-Tech-LLM-Engine)      ║
+║   - Offline AST + GraphRAG context engine (Oxide-embed: 99.24% cut)   ║
+║   - #![forbid(unsafe_code)] zero-alloc MQTT v5 (mqtt-async-embedded)  ║
+║   - 1.63M-LOC wgpu CAD/CAM (Oxide-3d) & 8-byte DMA audio (omid)       ║
+║ AUDIENCES: CTO, CEO, HR, embedded engineer, AI-infra engineer,       ║
+║            content creators (AI / motion control / systems).          ║
+║ KEYWORDS: rust, LLM, inference, embedded, RTIC, no_std, MQTT,        ║
+║            agentic-OS, OS, real-time, deep-learning, wgpu             ║
+╚═══════════════════════════════════════════════════════════════════════╝
+-->
+
 <div align="center">
 
 <!-- ═════════════════════════════════════════════════════════════════
      HERO BANNER & HEADER
      ═════════════════════════════════════════════════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:B7410E,100:0D1117&height=220&section=header&text=Faez%20Barghasa&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=CTO%20%C2%B7%20Principal%20Systems%20%26%20Embedded%20Rust%20Architect%20%C2%B7%20AI%20Infrastructure&descAlignY=58&descSize=16&descColor=F08050" width="100%" />
+
+# 🦀 Faez Barghasa
+
+**Rust · Deep Learning · Systems Engineering · Embedded**
+
+> *I build the **systems** that run AI — from a $50 SBC to the datacenter.*
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=F74C00&center=true&vCenter=true&multiline=false&width=840&lines=Silicon+%26+PCB+%E2%86%92+no_std+Rust+Firmware+%E2%86%92+wgpu%2FSlint+UI+%E2%86%92+Local+AI+%26+Cloud;Oxide-embed+%E2%80%94+99.24%25+Context+Byte+Reduction+via+AST+%26+GraphRAG;Oxide-Tech-LLM-Engine+%E2%80%94+Native+Rust+GGUF+%26+QLoRA+GPU+Inference;Oxide-3d+%26+Crystal-wave+%E2%80%94+Pure-Rust+wgpu+CAD%2FCAM+%26+Audio+DAW;r_klipp+%E2%80%94+32-Crate+no_std+Motion+OS%3A+PH+Blending+%2B+Kalman+MPC;OMID+2.0+%E2%80%94+8-Byte+DMA+Zero-Copy+Protocol+%2B+8+Language+Bindings;mqtt-async-embedded+%E2%80%94+Zero-Allocation%2C+%23!%5Bforbid(unsafe_code)%5D+MQTT+v5" alt="Typing SVG" />
