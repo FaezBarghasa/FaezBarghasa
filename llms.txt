@@ -1,0 +1,31 @@
+# Faez Barghasa — Principal Systems & Embedded Rust Architect, CTO at Oxide-Tech
+
+> "I build the systems that run AI — from a $50 SBC to the datacenter."
+
+## Summary
+Faez Barghasa is a Principal Systems Engineer, Embedded Rust Architect, AI Infrastructure Builder, and CTO at Oxide-Tech (https://oxide-tech.com/). He delivers complete vertical hardware-to-AI stacks in pure Rust: Altium multi-layer PCBs, `#![no_std]` Embassy/RTIC firmware, zero-copy DMA audio/control protocols, `wgpu` 3D CAD/DAW engines, native GGUF/QLoRA LLM inference, and offline AST/GraphRAG context engines.
+
+- Verified Scale (13 Flagship Repositories): 5,588 `.rs` files, 2,426,179 lines of Rust.
+- Contact: faez.barghasa.org@gmail.com | +98 935 508 5393 | https://oxide-tech.com/
+- GitHub: https://github.com/FaezBarghasa
+- Structured JSON-LD: https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/main/profile.json
+
+## Flagship Repositories (Verified Capabilities & Licenses)
+- [Oxide-embed](https://github.com/FaezBarghasa/Oxide-embed): Offline-first AST Code-ToC (`STAIR`), GraphRAG call-chain engine, and MCP stdio server (`21,625` LOC, `MIT OR Apache-2.0` + `COMMERCIAL_LICENSE.md`). Measured benchmark: `99.24%` byte reduction (`748,777 B` -> `5,686 B` in `4.24s` at `--budget 1500`). Demo: https://github.com/FaezBarghasa/Oxide-embed/blob/master/DEMO.md
+- [Oxide-Tech-LLM-Engine](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine): 22-crate pure-Rust GGUF inference, NF4 quantization, and QLoRA runtime with CUDA, ROCm, Metal, TPU, Qualcomm, RKNN, Hailo, and CPU backend crates (`85,232` LOC, `AGPL-3.0-or-later OR GPL-3.0-or-later` + `COMMERCIAL_LICENSE.md`). Demo: https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine/blob/master/DEMO.md
+- [r_klipp](https://github.com/FaezBarghasa/r_klipp): 32-crate `#![no_std]` Rust motion control OS for 3D printers, SMT Pick & Place, and 5-axis CNCs with Pythagorean-Hodograph corner blending, Kalman MPC, and DPLL clock sync (`34,651` LOC, `GPL-3.0-or-later` + `COMMERCIAL_LICENSE.md`). Demo: https://github.com/FaezBarghasa/r_klipp/blob/master/DEMO.md
+- [Oxide-3d](https://github.com/FaezBarghasa/Oxide-3d): Pure-Rust parametric 3D CAD/CAM, FEA/CFD simulation, and `wgpu` engine on `iced` and `rapier3d` (`1,630,022` LOC across `3,220` `.rs` files, `GPL-3.0-or-later` + `COMMERCIAL_LICENSE.md`).
+- [mqtt-async-embedded](https://github.com/FaezBarghasa/mqtt-async-embedded): Heap-free, `#![forbid(unsafe_code)]` async MQTT v3.1.1 & v5 client and broker workspace for Embassy and bare metal (`17,292` LOC, `MIT OR Apache-2.0`).
+- [omid](https://github.com/FaezBarghasa/omid): `#![no_std]` 8-byte DMA-aligned Object-MIDI 2.0 protocol with UACT audio framing, MIDI 2.0 UMP bridge, and C-ABI bindings for 8 languages (`3,037` LOC, `MIT OR Apache-2.0`). Demo: https://github.com/FaezBarghasa/omid/blob/master/DEMO.md
+- [ERPNext_Rust](https://github.com/FaezBarghasa/ERPNext_Rust): 31-crate enterprise ERP workspace (`433,086` LOC, `MIT OR Apache-2.0` + `COMMERCIAL_LICENSE.md`).
+- [Crystal-wave](https://github.com/FaezBarghasa/Crystal-wave): Pure-Rust audio DAW architecture using `iced 0.14` and `wgpu 30.0` GPU waveform shaders (`160,788` LOC, `MIT OR Apache-2.0`).
+- [Oxide-mesh-net](https://github.com/FaezBarghasa/Oxide-mesh-net): Zero-config QUIC mesh networking with `quinn`, `rustls`, `x25519`/`ed25519`, and `rkyv` (`18,768` LOC, `MIT OR Apache-2.0`).
+- [Oxide-Tech-IDE](https://github.com/FaezBarghasa/Oxide-Tech-IDE): Tauri v2 + React 19 + Rust IDE with `rust-analyzer` LSP, `portable-pty`, and embedded `probe-rs`/`defmt`/QEMU workflows (`MIT`).
+
+## Production Hardware & Clinical Deployments
+- Clinical CO2 Incubator HMI: Single Rust + Slint codebase deployed on Raspberry Pi 5 (60fps touch) and ESP32.
+- Medical Thermal Controller Board: Custom multi-layer Altium Designer PCB + `#![no_std]` STM32 Embassy firmware + ESP32 MQTT telemetry for medical autoclaves and ovens.
+
+## Engagement & Licensing
+- Roles: Fractional/Full-Time CTO, Principal Systems Architect, Embedded Rust Lead, AI Infrastructure Architect.
+- Licensing: Commercial/OEM licenses available for `Oxide-embed`, `Oxide-Tech-LLM-Engine`, `Oxide-3d`, `r_klipp`, `oxide-motive`, `Oxide-Tech-Local-Agent`, and `ERPNext_Rust`.

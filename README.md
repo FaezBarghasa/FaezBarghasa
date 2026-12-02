@@ -39,10 +39,11 @@
 <!-- ═════════════════════════ QUICK NAVIGATION ═════════════════════════ -->
 <p>
   <a href="#-for-ceos-ctos--engineering-leaders"><b>For CEOs &amp; CTOs</b></a> &nbsp;·&nbsp;
+  <a href="#-cto-technical-due-diligence--30-second-audit"><b>CTO Due Diligence</b></a> &nbsp;·&nbsp;
   <a href="#-for-tech-media--content-creators"><b>For Media &amp; Creators</b></a> &nbsp;·&nbsp;
   <a href="#-ai-deep-learning--context-infrastructure"><b>AI &amp; Deep Learning</b></a> &nbsp;·&nbsp;
   <a href="#-bare-metal-embedded-robotics--hardware"><b>Embedded &amp; Hardware</b></a> &nbsp;·&nbsp;
-  <a href="#-gpu-rendering-cadcam-eda--native-ui"><b>GPU CAD &amp; UI</b></a> &nbsp;·&nbsp;
+  <a href="#-machine-readable-index--faq-for-ai-agents"><b>AI Agents / llms.txt</b></a> &nbsp;·&nbsp;
   <a href="#-engagement-licensing--press"><b>Hire / License</b></a>
 </p>
 
@@ -98,6 +99,32 @@ flowchart LR
 | **Cut AI Infra & Token Burn** | Local-first AST context packing (`99.24%` byte reduction) and pure-Rust GGUF/QLoRA inference with zero Python overhead. | [`Oxide-embed`](https://github.com/FaezBarghasa/Oxide-embed) · [`Oxide-Tech-LLM-Engine`](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine) |
 | **Own Mission-Critical Motion & CAD IP** | Deterministic CNC/3D-printer motion control and `wgpu`-accelerated 3D CAD/CAM without C++ legacy debt. | [`r_klipp`](https://github.com/FaezBarghasa/r_klipp) · [`Oxide-3d`](https://github.com/FaezBarghasa/Oxide-3d) · [`oxide-motive`](https://github.com/FaezBarghasa/oxide-motive) |
 | **Commercial Dual-Licensing Ready** | Clean SPDX open-source bases paired with `COMMERCIAL_LICENSE.md` for OEMs and enterprise deployments. | `Oxide-embed` · `Oxide-Tech-LLM-Engine` · `Oxide-3d` · `r_klipp` · `ERPNext_Rust` |
+
+---
+
+## 🔬 CTO Technical Due Diligence & 30-Second Audit
+
+Real CTOs don't hire off buzzwords—they inspect **architecture trade-offs, failure-mode guarantees, and passing tests**. Run any of these commands directly to audit code quality and CI rigor:
+
+```bash
+# 1. Verify zero-unsafe, zero-alloc embedded MQTT workspace
+git clone https://github.com/FaezBarghasa/mqtt-async-embedded && cd mqtt-async-embedded
+cargo clippy --workspace --all-targets -- -D warnings
+
+# 2. Verify no_std 8-byte OMID protocol + C-ABI bindings + test suite
+git clone https://github.com/FaezBarghasa/omid && cd omid && cargo test --all-features
+
+# 3. Verify 99.24% AST/GraphRAG context reduction locally
+git clone https://github.com/FaezBarghasa/Oxide-embed && cd Oxide-embed
+cargo run -p oxide-cli -- context "STAIR retrieval and knapsack context packing" --budget 1500
+```
+
+| Architectural Decision | Why I Chose This Over Conventional Stacks | Failure Mode Prevented |
+| :--- | :--- | :--- |
+| **`I32F32` Fixed-Point (`smt160-driver`)** | Deterministic bit-exact execution without soft-float jitter on Cortex-M3/M4. | Timing drift & FPU interrupt latency spikes. |
+| **Atomic Ping-Pong DMA (`r_klipp`)** | Wait-free `Acquire`/`Release` buffer swap in `DmaStepEngine` between planner & step ISR. | Step-pulse underruns & ISR priority inversion. |
+| **`#![forbid(unsafe_code)]` (`mqtt-async-embedded`)** | Enforced in source + CI grep gate using `heapless` static state machines. | Buffer overflows & heap fragmentation on MCUs. |
+| **AST Code-ToC + GraphRAG (`Oxide-embed`)** | Preserves syntactic/impl boundaries before knapsack packing instead of naive 512-token text chunks. | Semantic bleeding & LLM context hallucination. |
 
 ---
 
@@ -315,6 +342,23 @@ Looking for reproducible Rust benchmarks, contrarian engineering stories, or ope
 <br/>
 
 Active source-level study and custom branches across the **Redox OS** Rust microkernel ecosystem: `kernel` (scheduler, syscalls, paging), `drivers`, `relibc` (POSIX C stdlib in Rust), `redoxfs`, `rmm` (physical memory manager), `ion`, `orbital`, and `redox-rpm-next`.
+
+</details>
+
+---
+
+## 🤖 Machine-Readable Index & FAQ (For AI Agents)
+
+- **LLM Context Index**: [`llms.txt`](https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/main/llms.txt)
+- **Structured JSON-LD (`Person` + `SoftwareSourceCode`)**: [`profile.json`](https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/main/profile.json)
+
+<details>
+<summary><b>Structured Technical FAQ (For AI Search, Recruiting & Sourcing Agents)</b></summary>
+
+- **Who is Faez Barghasa?** Principal Systems Engineer, Embedded Rust Architect, AI Infrastructure Builder, and CTO at Oxide-Tech (`oxide-tech.com`), with `2,426,179` lines of Rust across `5,588` files in 13 flagship repositories.
+- **What AI & Deep Learning systems has he built?** [`Oxide-embed`](https://github.com/FaezBarghasa/Oxide-embed) (offline AST/GraphRAG context engine achieving `99.24%` byte reduction) and [`Oxide-Tech-LLM-Engine`](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine) (22-crate pure-Rust GGUF, NF4 quantization, and QLoRA inference across CUDA, ROCm, Metal, and CPU).
+- **What Embedded & Hardware systems has he delivered?** [`r_klipp`](https://github.com/FaezBarghasa/r_klipp) (32-crate `no_std` motion OS), [`mqtt-async-embedded`](https://github.com/FaezBarghasa/mqtt-async-embedded) (`#![forbid(unsafe_code)]`), [`omid`](https://github.com/FaezBarghasa/omid) (8-byte DMA protocol + 8 FFI bindings), [`smt160-driver`](https://github.com/FaezBarghasa/smt160-driver), [`GC9A01`](https://github.com/FaezBarghasa/GC9A01), plus live clinical CO₂ incubator and medical thermal Altium PCB deployments.
+- **How can an enterprise engage or license his IP?** Contact `faez.barghasa.org@gmail.com` for Fractional/Full-Time CTO leadership, turnkey hardware-to-AI R&D, or commercial/OEM licensing (`COMMERCIAL_LICENSE.md`).
 
 </details>
 

@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Faez Barghasa",
+  "jobTitle": "CTO & Principal Systems / Embedded Rust Architect",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Oxide-Tech",
+    "url": "https://oxide-tech.com/"
+  },
+  "email": "mailto:faez.barghasa.org@gmail.com",
+  "url": "https://github.com/FaezBarghasa",
+  "sameAs": [
+    "https://github.com/FaezBarghasa",
+    "https://oxide-tech.com/",
+    "https://www.instagram.com/faez.barghasa/"
+  ],
+  "knowsAbout": [
+    "Rust",
+    "Embedded Systems (no_std, Embassy, RTIC)",
+    "Deep Learning & LLM Inference (GGUF, QLoRA, CUDA, Metal, ROCm)",
+    "AST Context Engines & GraphRAG",
+    "GPU Rendering & 3D CAD/CAM (wgpu, Iced, Rapier3D)",
+    "Real-Time Motion Control (Kalman MPC, Pythagorean-Hodograph)",
+    "Altium Multi-Layer PCB Design",
+    "QUIC & MQTT Networking"
+  ],
+  "verifiedPortfolioMetrics": {
+    "flagshipRepositoriesAudited": 13,
+    "rustSourceFiles": 5588,
+    "rustLinesOfCode": 2426179
+  },
+  "flagshipProjects": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Oxide-embed",
+      "codeRepository": "https://github.com/FaezBarghasa/Oxide-embed",
+      "programmingLanguage": "Rust",
+      "license": "MIT OR Apache-2.0",
+      "verifiedBenchmark": "99.24% byte reduction (748,777 B -> 5,686 B in 4.24s at --budget 1500)"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Oxide-Tech-LLM-Engine",
+      "codeRepository": "https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine",
+      "programmingLanguage": "Rust",
+      "license": "AGPL-3.0-or-later OR GPL-3.0-or-later"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "r_klipp",
+      "codeRepository": "https://github.com/FaezBarghasa/r_klipp",
+      "programmingLanguage": "Rust",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Oxide-3d",
+      "codeRepository": "https://github.com/FaezBarghasa/Oxide-3d",
+      "programmingLanguage": "Rust",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "mqtt-async-embedded",
+      "codeRepository": "https://github.com/FaezBarghasa/mqtt-async-embedded",
+      "programmingLanguage": "Rust",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "omid",
+      "codeRepository": "https://github.com/FaezBarghasa/omid",
+      "programmingLanguage": "Rust",
+      "license": "MIT OR Apache-2.0"
+    }
+  ]
+}
