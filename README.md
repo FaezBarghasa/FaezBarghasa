@@ -3,14 +3,23 @@
 <!-- ═════════════════════════════════════════════════════════════════
      HERO BANNER & HEADER
      ═════════════════════════════════════════════════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:B7410E,100:0D1117&height=220&section=header&text=Faez%20Barghasa&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=CTO%20·%20Principal%20Systems%20Engineer%20·%20Rust%20Architect&descAlignY=58&descSize=16&descColor=F08050" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:B7410E,100:0D1117&height=220&section=header&text=Faez%20Barghasa&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=CTO%20%C2%B7%20Principal%20Systems%20%26%20Embedded%20Rust%20Architect%20%C2%B7%20AI%20Infrastructure&descAlignY=58&descSize=16&descColor=F08050" width="100%" />
 
-<!-- ═══════════════════════ TYPING ANIMATION ═══════════════════════ -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=F74C00&center=true&vCenter=true&multiline=false&width=780&lines=Full-Stack+Solo+Delivery%3A+Schematic+%E2%86%92+PCB+%E2%86%92+Firmware+%E2%86%92+HMI+%E2%86%92+Cloud;r_klipp+%E2%80%94+Universal+Motion+OS%3A+PH+Blending+%2B+Kalman+MPC+%2B+DPLL;OMID+2.0+%E2%80%94+no_std+Audio+%26+Control+Protocol+%7C+DMA+Zero-Copy;mqtt-async-embedded+%E2%80%94+Zero-Allocation+MQTT+v5+for+Bare-Metal;NexusForge+%E2%80%94+Local-First+Self-Evolving+Cognitive+OS;slintcn+%E2%80%94+Shadcn-Grade+60FPS+UI+Component+Kit+for+Slint+%26+Rust;smt160-driver+%E2%80%94+0.05%C2%B0C+Precision+Deterministic+I32F32+Driver;From+bare+silicon+to+production+cloud+%E2%80%94+all+in+Rust." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=F74C00&center=true&vCenter=true&multiline=false&width=840&lines=Silicon+%26+PCB+%E2%86%92+no_std+Rust+Firmware+%E2%86%92+wgpu%2FSlint+UI+%E2%86%92+Local+AI+%26+Cloud;Oxide-embed+%E2%80%94+99.24%25+Context+Byte+Reduction+via+AST+%26+GraphRAG;Oxide-Tech-LLM-Engine+%E2%80%94+Native+Rust+GGUF+%26+QLoRA+GPU+Inference;Oxide-3d+%26+Crystal-wave+%E2%80%94+Pure-Rust+wgpu+CAD%2FCAM+%26+Audio+DAW;r_klipp+%E2%80%94+32-Crate+no_std+Motion+OS%3A+PH+Blending+%2B+Kalman+MPC;OMID+2.0+%E2%80%94+8-Byte+DMA+Zero-Copy+Protocol+%2B+8+Language+Bindings;mqtt-async-embedded+%E2%80%94+Zero-Allocation%2C+%23!%5Bforbid(unsafe_code)%5D+MQTT+v5" alt="Typing SVG" />
 </a>
 
 <br/><br/>
+
+<!-- ═════════════════════════ QUICK NAVIGATION ═════════════════════════ -->
+<p>
+  <a href="#-for-ceos-ctos--engineering-leaders"><b>For CEOs &amp; CTOs</b></a> &nbsp;·&nbsp;
+  <a href="#-for-tech-media--content-creators"><b>For Media &amp; Creators</b></a> &nbsp;·&nbsp;
+  <a href="#-ai-deep-learning--context-infrastructure"><b>AI &amp; Deep Learning</b></a> &nbsp;·&nbsp;
+  <a href="#-bare-metal-embedded-robotics--hardware"><b>Embedded &amp; Hardware</b></a> &nbsp;·&nbsp;
+  <a href="#-gpu-rendering-cadcam-eda--native-ui"><b>GPU CAD &amp; UI</b></a> &nbsp;·&nbsp;
+  <a href="#-engagement-licensing--press"><b>Hire / License</b></a>
+</p>
 
 <!-- ═════════════════════════ QUICK BADGES ═════════════════════════ -->
 <a href="mailto:faez.barghasa.org@gmail.com">
@@ -25,234 +34,181 @@
   <img src="https://img.shields.io/badge/Instagram-%40faez.barghasa-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
 </a>
 &nbsp;
-<img src="https://img.shields.io/badge/Location-Karaj%20%2F%20Tehran%2C%20Iran-0D1117?style=flat-square&logo=googlemaps&logoColor=F74C00"/>
+<img src="https://img.shields.io/badge/Rust_Portfolio-2.42M%2B_LOC_%7C_5%2C588_Files-000000?style=flat-square&logo=rust&logoColor=white"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Status-🟢_Available_for_Consulting_%26_Leadership-2E7D32?style=flat-square"/>
+<img src="https://img.shields.io/badge/Status-Available_for_CTO_%2F_Consulting_%2F_OEM_Licensing-2E7D32?style=flat-square"/>
 
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=FaezBarghasa&label=Profile+Visits&color=B7410E&style=flat-square" />
 &nbsp;
 <img src="https://img.shields.io/github/followers/FaezBarghasa?label=Followers&style=flat-square&color=2E86C1"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Rust_Experience-5%2B_Years_Deep-000000?style=flat-square&logo=rust&logoColor=white"/>
 
 </div>
 
 ---
 
-## 🎯 Executive Summary & Architectural Philosophy
+## 🎯 Executive Thesis: One Architect, Silicon to AI
 
-<img align="right" width="340" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FaezBarghasa&layout=donut&hide_border=true&title_color=F74C00&text_color=555555&bg_color=FAFAFA&langs_count=5&hide=c,shell,html,css,makefile,cmake" />
+Most deep-tech companies burn months and millions coordinating 4–5 siloed teams (PCB layout, embedded firmware, GPU/desktop UI, distributed backend, and AI/ML). I deliver **the entire vertical stack in pure Rust** — eliminating integration friction, runtime garbage collection, and memory-safety vulnerabilities from bare metal up to native LLM inference.
 
-I am a **Senior Systems Engineer** and **CTO at oxide-tech**, specializing in high-reliability embedded systems, deterministic motion control, real-time audio/hardware protocols, and modern HMIs.
+> **Verified Portfolio Scale**: **5,588 `.rs` files** and **2,426,179 lines of Rust** across 13 flagship repositories — backed by live clinical/industrial hardware deployments, commercial dual-licensing, and CI-verified codebases.
 
-My portfolio embodies **complete vertical ownership** — transforming physical requirements and mathematical models into verified hardware and software without third-party integration friction:
-
-$$\boxed{\text{Schematic Capture}} \xrightarrow{\text{Altium}} \boxed{\text{Multi-Layer PCB}} \xrightarrow{\text{no\_std Rust}} \boxed{\text{Embassy Firmware}} \xrightarrow{\text{OMID / MQTT}} \boxed{\text{Redox / Embedded Linux}} \xrightarrow{\text{Slint / Tauri}} \boxed{\text{60FPS Native HMI}}$$
-
-```rust
-impl FaezBarghasa {
-    const PHILOSOPHY: &'static str = "Performance, memory safety, and determinism are non-negotiable.";
-    
-    pub fn core_stack() -> [&'static str; 16] {
-        [
-            "no_std Embedded Rust", "Embassy Async HAL", "STM32 / ESP32 / RPi5",
-            "Altium Multi-Layer PCB", "Fixed-Point I32F32 Math", "MISRA-C / IEC 62304",
-            "OMID 2.0 (MIDI 2.0 + DMA)", "mqtt-async-embedded", "r_klipp (Kalman MPC)",
-            "Slint 60FPS Native HMI", "slintcn Component Kit", "Tauri v2 Desktop",
-            "SurrealDB Multi-Model", "actix-web Microservices", "Redox OS Internals",
-            "proptest & libfuzzer Formal Rigor"
-        ]
-    }
-}
+```mermaid
+flowchart LR
+  A["Altium Schematic & Multi-Layer PCB"] --> B["no_std Embassy Firmware (STM32 / ESP32)"]
+  B --> C["OMID 2.0 / Zero-Alloc MQTT v5 / QUIC"]
+  C --> D["Redox OS / Embedded Linux"]
+  D --> E["Slint 60FPS / Iced wgpu / Tauri v2"]
+  E --> F["Local AI (Oxide-embed & LLM Engine)"]
 ```
-
-### 💎 What Sets My Engineering Apart:
-1. **Vertical Solo Delivery**: Capability to take an idea from blank schematic in Altium to custom multi-layer PCB, `#![no_std]` Rust firmware, cloud telemetry ingestion, and a smooth 60fps Slint touchscreen HMI.
-2. **Mathematical & Deterministic Rigor**: Replacing floating-point nondeterminism with `I32F32` fixed-point math, implementing Kalman-filtered Model Predictive Control (MPC), and applying Pythagorean-Hodograph (PH) continuous-curvature motion profiles.
-3. **Zero Dynamic Allocation Purity**: Writing `#![forbid(unsafe_code)]` bare-metal networking and DMA drivers with static buffer guarantees and zero production panics.
-4. **Verifiable Agentic Infrastructure**: Pioneering deterministic, self-evolving coding workflows (`NexusForge`, `.evolver`, property testing, and fuzzing).
 
 ---
 
-## 🛠️ Comprehensive Technology Matrix
+## 💼 For CEOs, CTOs & Engineering Leaders
+
+| Business Priority | How My Architecture Delivers ROI | Verifiable Proof |
+| :--- | :--- | :--- |
+| **Eliminate Hardware-to-Cloud Handoff Tax** | One accountable Principal/CTO shipping Altium PCBs, `#![no_std]` firmware, 60fps Slint HMIs, and `actix-web` / `SurrealDB` backends. | Live Clinical CO₂ Incubator · Medical Thermal PCB · [`mqtt-async-embedded`](https://github.com/FaezBarghasa/mqtt-async-embedded) |
+| **Cut AI Infra & Token Burn** | Local-first AST context packing (`99.24%` byte reduction) and pure-Rust GGUF/QLoRA inference with zero Python overhead. | [`Oxide-embed`](https://github.com/FaezBarghasa/Oxide-embed) · [`Oxide-Tech-LLM-Engine`](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine) |
+| **Own Mission-Critical Motion & CAD IP** | Deterministic CNC/3D-printer motion control and `wgpu`-accelerated 3D CAD/CAM without C++ legacy debt. | [`r_klipp`](https://github.com/FaezBarghasa/r_klipp) · [`Oxide-3d`](https://github.com/FaezBarghasa/Oxide-3d) · [`oxide-motive`](https://github.com/FaezBarghasa/oxide-motive) |
+| **Commercial Dual-Licensing Ready** | Clean SPDX open-source bases paired with `COMMERCIAL_LICENSE.md` for OEMs and enterprise deployments. | `Oxide-embed` · `Oxide-Tech-LLM-Engine` · `Oxide-3d` · `r_klipp` · `ERPNext_Rust` |
+
+---
+
+## 📰 For Tech Media, Content Creators & Industry Analysts
+
+Looking for reproducible Rust benchmarks, contrarian engineering stories, or open-source alternatives to legacy C++/Python stacks? Every flagship below is open for **technical deep-dives, live stream demos, and citations**:
+
+| Headline Hook | Repository | Measured / Verifiable Fact |
+| :--- | :--- | :--- |
+| **"99.24% AI Context Byte Reduction Offline in Rust"** | [`Oxide-embed`](https://github.com/FaezBarghasa/Oxide-embed) | `oxide-embed context ... --budget 1500` compressed `21,158` lines (`748,777 B`) to `29` lines (`5,686 B`) in `4.24s`. |
+| **"Pure-Rust LLM & QLoRA Inference Without Python"** | [`Oxide-Tech-LLM-Engine`](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine) | `85,232` LOC across CUDA, ROCm, Metal, CPU, and QLoRA/GGUF crates. |
+| **"Rewriting Klipper's Motion Engine in `no_std` Rust"** | [`r_klipp`](https://github.com/FaezBarghasa/r_klipp) | `32`-crate workspace (`34,651` LOC) with PH corner blending, Kalman MPC, and DPLL clock sync. |
+| **"A 1.63M-LOC Pure-Rust CAD/CAM Engine on `wgpu`"** | [`Oxide-3d`](https://github.com/FaezBarghasa/Oxide-3d) | `3,220` `.rs` files combining `iced`, `wgpu`, `rapier3d`, and `parry3d`. |
+| **"An 8-Byte Zero-Copy Audio & Control Protocol"** | [`omid`](https://github.com/FaezBarghasa/omid) | Clock-locked DMA framing + MIDI 2.0 UMP bridge + C-ABI bindings for 8 languages. |
+
+---
+
+## 🧠 AI, Deep Learning & Context Infrastructure
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ Bare-Metal, Embedded & Hardware
-- **Languages**: Rust (`#![no_std]`, `alloc`, `core`), C/C++ (FFI)
-- **Runtimes & Frameworks**: `Embassy` (Async Embedded), `embedded-hal` v1.0, `cortex-m`, `probe-rs`
-- **Silicon Targets**: STM32 (Cortex-M4F/M7), ESP32 (Xtensa/RISC-V), Raspberry Pi 5 (ARM64), x86_64
-- **Hardware Design**: Multi-layer PCB Layout, Impedance Matching, Power Integrity in **Altium Designer**
-- **Safety & Math**: `fixed` (`I32F32`), `heapless`, `defmt` zero-cost logging, MISRA-C & IEC 62304 principles
+### 🔍 [`Oxide-embed`](https://github.com/FaezBarghasa/Oxide-embed) — AST Context Engine & GraphRAG
+> **Offline-first STAIR Code-ToC retriever, Memanto semantic memory, and GraphRAG MCP server.**
+- **Surgical Symbol Slicing**: AST-indexed call chains (`callers`, `callees`, `impact`) with zero semantic bleeding.
+- **Knapsack Context Packing**: Measured **99.24% byte reduction** (`748,777 B` → `5,686 B` in `4.24s` at `--budget 1500`).
+- **Dual-Licensed**: `MIT OR Apache-2.0` core + Enterprise Support (`COMMERCIAL_LICENSE.md`).
 
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Protocols, Streaming & Real-Time I/O
-- **Custom Standards**: `OMID 2.0` (Object-MIDI · Unified Audio & Hardware Protocol)
-- **Industrial Protocols**: `MQTT v3.1.1 / v5` (Zero-Alloc), `MIDI 2.0 UMP`, `smoltcp`, `embassy-net`
-- **Bus Interfaces**: High-Speed DMA Zero-Copy, SPI, I2C, UART, USB HS / CDC, BLE GATT
-- **FFI & Interop**: `UniFFI`, C-ABI (`.so` / `.dll`), TypeScript, Go, Python, Dart, C#, Kotlin
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🖥️ Native UI, HMI & Cross-Platform
-- **Declarative HMI**: `Slint` (60fps capacitive touch on RPi5 & ESP32), `slintcn` (`my-slint-kit`)
-- **Desktop Platforms**: `Tauri v2` (Rust backend + TypeScript/React frontend), `Dioxus` (RSX)
-- **Mobile & Full-Stack**: Jetpack Compose (Android), React 19, Tailwind CSS v4, Recharts
-- **Backend & Storage**: `actix-web`, `tokio`, `SurrealDB` (Multi-model & Time-series)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ Systems Research, Verification & AI
-- **Microkernel Internals**: `Redox OS` (Kernel paging, syscalls, `relibc`, `netstack`, `zerod` IPC)
-- **Formal Verification**: `proptest` (Property-based testing), `libfuzzer-sys` (Packet fuzzing), HIL `sim` crates
-- **Agentic OS & AI**: `NexusForge` (`Oxide-Tech-Local-Agent`), AST code graph mapping, `bwrap` sandboxed rollback
-- **EDA Innovation**: `oxide-eda` (Rust-native AI-first schematic & PCB exploration)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🏛️ System Architecture: The Full-Stack Vertical Slice
-
-The diagram below illustrates the actual data and control pipeline powering my deployed medical instruments, motion controllers, and IoT platforms:
-
-```
-┌──────────────────────────────────────────────────────────────────────────────────────────────────┐
-│                                  VERTICAL SLICE ARCHITECTURE                                     │
-└──────────────────────────────────────────────────────────────────────────────────────────────────┘
-   [ Altium Multi-Layer PCB ] ──► Dual Sensor & Power Safety Interlocks
-              │
-              ▼ (SPI / I2C / Timer Capture via DMA)
-   [ STM32 / ESP32 Firmware ] ──► no_std Embassy Async + I32F32 Fixed-Point DSP + PID/MPC Loops
-              │
-              ▼ (OMID 2.0 / Zero-Copy MQTT v5 Streaming)
-   [ Embedded Gateway / RPi5] ──► Redox OS / Embedded Linux Userspace Driver Layer
-              │
-              ├─────────────────────────────────────────┬──────────────────────────────────────────┐
-              ▼                                         ▼                                          ▼
-   [ Slint 60FPS Local HMI ]               [ actix-web + SurrealDB Cloud ]            [ Tauri v2 Desktop Suite ]
-   • Capacitive Touch UI                   • Real-Time Telemetry Ingestion            • Real-Time AST & Compiler Guard
-   • Dual Target (RPi5 & ESP32)            • Time-Series Audit Logging                • BYOK AI Copilot Router
-   • slintcn Component System              • Bilingual (EN/FA) Dashboard              • Live Hardware Configuration
-```
-
----
-
-## 🚀 Flagship Systems Engineering (The Core)
-
-<!-- ══════════════════════ OMID ══════════════════════ -->
-<table>
-<tr>
-<td colspan="2">
-
-### 🎹 [`omid`](https://github.com/FaezBarghasa/omid) — Object-MIDI · Unified Audio & Hardware Protocol
-
-> **A `#![no_std]` Rust library for next-generation MIDI, digital audio, and hardware control events.**
-> Architected to specification **OMID 2.0.0 (Global Unified Audio, Control & Driver Standard).**
-
-A ground-up hardware-level event system designed for zero-copy DMA pipelines, USB/PCIe high-speed endpoints, and IoT wireless interfaces — with MIDI 2.0 translation built in.
-
-| Core Architectural Pillar | Technical Specification & Implementation |
-|:---|:---|
-| **8-Byte Fixed Packets** | DMA-aligned, cache-line friendly layout with zero serialization overhead and instantaneous bit-mask decoding. |
-| **High-Resolution ADC** | 12-bit faders (`0..=4095`), 16-bit key velocity (`0..=65535`), automatic `RAW_DATA` flag dispatch. |
-| **Haptic Force Feedback** | Bi-directional EM coil actuation profiles: Hammer Strike, Spring Tension, and Kinetic Dampening. |
-| **UACT Clock-Locked Framing** | Synchronized PCM audio + control data packed into single clock-locked DMA frames (up to 192kHz). |
-| **Lock-Free SPMC Dispatcher** | Core affinity-pinned real-time DSP threads with configurable zero-latency callback hooks. |
-| **Sub-μs RTT Auditing** | Monotonic hardware timer hooks for host-to-device round-trip latency verification. |
-| **Universal MIDI 2.0 Bridge** | Encapsulates OMID packets into standard 128-bit MIDI 2.0 Universal MIDI Packets (UMP). |
-| **8 Multi-Language Bindings** | Clean C-ABI bindings (`libomid.so` / `omid.dll`) for **C++, Go, Python, TypeScript, Dart, C#, Java/Kotlin**. |
-
-<div align="center">
-
-![Status](https://img.shields.io/badge/Status-🔥_Active_Standard-B7410E?style=flat-square)
-![Lang](https://img.shields.io/badge/Rust-Core_no__std-000000?style=flat-square&logo=rust)
+[![CI](https://img.shields.io/github/actions/workflow/status/FaezBarghasa/Oxide-embed/ci.yml?style=flat-square&label=CI)](https://github.com/FaezBarghasa/Oxide-embed/actions)
 ![License](https://img.shields.io/badge/License-MIT_%2F_Apache--2.0-blue?style=flat-square)
-![Safety](https://img.shields.io/badge/Memory_Safety-%23!%5Bno__std%5D_Zero_Alloc-1B5E20?style=flat-square)
 
-</div>
+</td>
+<td width="50%" valign="top">
+
+### ⚡ [`Oxide-Tech-LLM-Engine`](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine) — Native LLM & QLoRA Runtime
+> **Pure-Rust GGUF inference, quantization, and multi-backend GPU execution (`85K+` LOC).**
+- **Hardware Backends**: Dedicated crates for CUDA, ROCm, Metal, TPU, Qualcomm, RKNN, Hailo, and CPU.
+- **Training & Tuning**: Native QLoRA (`oxide-lora`) and quantization (`oxide-quant`) with zero Python runtime.
+- **Dual-Licensed**: `AGPL-3.0-or-later` + Commercial OEM (`COMMERCIAL_LICENSE.md`).
+
+[![CI](https://img.shields.io/github/actions/workflow/status/FaezBarghasa/Oxide-Tech-LLM-Engine/ci.yml?style=flat-square&label=CI)](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine/actions)
+![License](https://img.shields.io/badge/License-AGPL--3.0_%2F_Commercial-blue?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [`Oxide-Tech-Local-Agent`](https://github.com/FaezBarghasa/Oxide-Tech-Local-Agent) — Cognitive Agent OS
+> **Local-first agentic architecture powered by `rmcp`, `rig`, `qdrant`, `wasmtime` (WASI 0.2), and `SurrealDB`.**
+- **Sandboxed Execution**: Atomic `git` checkpoints + `bwrap` / WASI 0.2 isolation for compiler-verified edits.
+
+![License](https://img.shields.io/badge/License-Apache--2.0_%2F_Commercial-blue?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧬 [`NeuroLoop`](https://github.com/FaezBarghasa/NeuroLoop) — Biometric Cognitive Telemetry
+> **Correlating wearable physiological signals (HRV, PPG, EEG) with engineering focus.**
+- **Signal Pipeline**: Real-time cognitive-load & fatigue telemetry for adaptive developer tooling.
+
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 </td>
 </tr>
 </table>
 
-<!-- ════════════════════ r_klipp + mqtt ════════════════════ -->
+---
+
+## ⚡ Bare-Metal Embedded, Robotics & Hardware
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🖨️ [`r_klipp`](https://github.com/FaezBarghasa/r_klipp) — Universal Motion Control OS
+### 🖨️ [`r_klipp`](https://github.com/FaezBarghasa/r_klipp) — Universal `no_std` Motion OS
+> **32-crate real-time OS for 3D printers, SMT Pick & Place, and 5-Axis CNCs (`34.6K` LOC).**
+- **Pythagorean-Hodograph (PH) Blending**: Continuous-curvature cornering with 31-phase jerk-limited profiles.
+- **Kalman MPC & DPLL**: State-space thermal regulation + sub-µs distributed MCU clock sync.
 
-> **`#![no_std]` real-time machine operating system for 3D printers, SMT Pick & Place, and 5-Axis CNCs.**
-
-- **Pythagorean-Hodograph (PH) Corner Blending**: Continuous-curvature trajectory generation with G4 31-phase jerk-limited profiling.
-- **State-Space Model Predictive Control (MPC)**: Thermal regulation using real-time Kalman filter state estimation.
-- **Distributed Phase-Locked Loop (DPLL)**: Sub-microsecond clock synchronization across multiple distributed MCUs.
-- **Dual-Level Concurrency**: Cooperative async IO event loop alongside preemptive real-time timer interrupt handlers.
-- **Hardware-Agnostic HAL**: Decoupled kinematic core using generic `embedded-hal` peripheral traits.
-
-<div align="center">
-
-![Stars](https://img.shields.io/github/stars/FaezBarghasa/r_klipp?style=flat-square&color=F74C00&label=⭐)
-![Lang](https://img.shields.io/badge/Rust-98.1%25_no__std-000000?style=flat-square&logo=rust)
-![Target](https://img.shields.io/badge/Target-STM32_%2F_RP2040_%2F_Cortex--M-03234B?style=flat-square)
-
-</div>
+[![Stars](https://img.shields.io/github/stars/FaezBarghasa/r_klipp?style=flat-square&color=F74C00)](https://github.com/FaezBarghasa/r_klipp)
+![License](https://img.shields.io/badge/License-GPL--3.0_%2F_Commercial-blue?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-### 📡 [`mqtt-async-embedded`](https://github.com/FaezBarghasa/mqtt-async-embedded) — Zero-Alloc MQTT
+### 📡 [`mqtt-async-embedded`](https://github.com/FaezBarghasa/mqtt-async-embedded) — Zero-Alloc MQTT v5
+> **Heap-free, `#![forbid(unsafe_code)]` MQTT v3.1.1 & v5 client for Embassy & bare metal (`17.2K` LOC).**
+- **DMA Streaming**: `begin_stream_publish` for zero-copy sensor bursts over `embassy-net`, `smoltcp`, or QUIC.
 
-> **Heap-free, `#![forbid(unsafe_code)]` MQTT v3.1.1 & v5 client for Embassy and Redox OS.**
-
-- **Strict Zero-Allocation**: Stack-allocated finite state machine powered by `heapless` static buffers.
-- **True DMA Streaming**: `begin_stream_publish` API enables zero-copy sensor burst uploads directly from hardware registers.
-- **Smart Transport Fallback**: Resilient QUIC-to-TCP fallback for intermittent wireless links.
-- **Microkernel & UI Integration**: Explicit bindings for Redox OS userspace and Slint UI callbacks.
-- **Universal Transport**: Runs over `embedded-hal-async`, `smoltcp`, `embassy-net`, or POSIX sockets.
-
-<div align="center">
-
-![Stars](https://img.shields.io/github/stars/FaezBarghasa/mqtt-async-embedded?style=flat-square&color=F74C00&label=⭐)
-![Lang](https://img.shields.io/badge/Rust-100%25-000000?style=flat-square&logo=rust)
+[![Stars](https://img.shields.io/github/stars/FaezBarghasa/mqtt-async-embedded?style=flat-square&color=F74C00)](https://github.com/FaezBarghasa/mqtt-async-embedded)
 ![Safety](https://img.shields.io/badge/Safety-%23!%5Bforbid(unsafe_code)%5D-1B5E20?style=flat-square)
-
-</div>
+![License](https://img.shields.io/badge/License-MIT_%2F_Apache--2.0-blue?style=flat-square)
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 🧠 [`Oxide-Tech-Local-Agent`](https://github.com/FaezBarghasa/Oxide-Tech-Local-Agent) (NexusForge) — Cognitive Engineering OS
+### 🎹 [`omid`](https://github.com/FaezBarghasa/omid) — OMID 2.0 Audio & Control Protocol
+> **`#![no_std]` 8-byte DMA-aligned protocol unifying MIDI 2.0 UMP, 192kHz UACT audio, and haptics.**
+- **8 Language Bindings**: C-ABI (`libomid.so`) for C++, Go, Python, TypeScript, Dart, C#, and Kotlin/Java.
 
-> **A local-first, self-evolving cognitive operating system for deterministic systems engineering.**
+[![CI](https://img.shields.io/github/actions/workflow/status/FaezBarghasa/omid/ci.yml?style=flat-square&label=CI)](https://github.com/FaezBarghasa/omid/actions)
+![License](https://img.shields.io/badge/License-MIT_%2F_Apache--2.0-blue?style=flat-square)
 
-- **Code Graph Topology Engine**: Multi-modal AST and dynamic Call Graph mapping for deterministic repository introspection.
-- **Dynamic LoRA Hot-Swapping**: Real-time task-specific adapter switching for embedded verification, refactoring, and linting.
-- **Atomic Rollback & Sandbox**: Checkpoint execution leveraging `git stash create` and sandboxed `bwrap` container execution.
-- **Verifiable AI Workflow**: Guarantees test-proven, compiler-checked modifications for safety-critical codebases.
+</td>
+<td width="50%" valign="top">
 
-<div align="center">
+### 🌡️ [`smt160-driver`](https://github.com/FaezBarghasa/smt160-driver) & [`GC9A01`](https://github.com/FaezBarghasa/GC9A01)
+> **Production `embedded-hal` 1.x `no_std` peripheral drivers.**
+- **`smt160-driver`**: `I32F32` fixed-point duty-cycle temperature math (`0.05°C` target) + STM32 DMA capture.
+- **`GC9A01`**: Round 240×240 SPI TFT driver with `embedded-graphics-core` batched writes.
 
-![Status](https://img.shields.io/badge/Status-⚡_Active_Development-512DA8?style=flat-square)
-![Stack](https://img.shields.io/badge/Rust_%2B_Tauri_v2_%2B_Local_LLM-000000?style=flat-square&logo=rust)
-![Sandbox](https://img.shields.io/badge/Security-bwrap_Sandboxed_Execution-455A64?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT_%2F_Apache--2.0-blue?style=flat-square)
 
-</div>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 Clinical CO₂ Incubator HMI *(Production Deployed)*
+> **Single Rust + Slint codebase running across Raspberry Pi 5 (60fps touch) and ESP32.**
+- Closed-loop CO₂, temperature, and humidity regulation with redundant sensor interlocks.
+
+![Status](https://img.shields.io/badge/Status-Production_Live-00897B?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔥 Medical Thermal Controller Board *(Altium + STM32)*
+> **Multi-layer Altium PCB + `#![no_std]` STM32 Embassy firmware + ESP32 MQTT telemetry.**
+- Architected for medical autoclaves, ovens, and bain-maries under IEC 62304 fail-safe principles.
+
+![Status](https://img.shields.io/badge/PCB-Altium_%2B_STM32-0D47A1?style=flat-square)
 
 </td>
 </tr>
@@ -260,102 +216,44 @@ A ground-up hardware-level event system designed for zero-copy DMA pipelines, US
 
 ---
 
-## 🏭 Commercial & Production Deployments (`oxide-tech` Ecosystem)
+## 🎨 GPU Rendering, CAD/CAM, EDA & Native UI
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 CO₂ Incubator HMI *(Clinical — Deployed)*
+### 🧊 [`Oxide-3d`](https://github.com/FaezBarghasa/Oxide-3d) — Parametric 3D CAD/CAM Engine
+> **1.63M-LOC pure-Rust CAD/CAM & physics engine on `iced`, `wgpu`, `rapier3d`, and `parry3d`.**
+- Covers geometry ops, FEA/CFD/topopt simulation crates, CAM toolpaths, and metrology.
 
-> **Single Rust + Slint codebase deployed across two distinct hardware tiers in a live clinical laboratory.**
-
-- **Tier 1 (Raspberry Pi 5)**: Smooth 60fps capacitive touch touchscreen running on embedded Linux.
-- **Tier 2 (ESP32 + LCD)**: Identical data model and state machine executing on constrained microcontrollers.
-- **Closed-Loop Regulation**: Real-time CO₂ concentration, temperature, and relative humidity control.
-- **Fail-Safe Interlocks**: Redundant sensor cross-validation and thermal overrun protection.
-- 🟢 **Live in production clinical operation.**
-
-<div align="center">
-
-![Status](https://img.shields.io/badge/Status-✅_Production_Live-00897B?style=flat-square)
-![Stack](https://img.shields.io/badge/Rust_%2B_Slint-RPi5_%2B_ESP32-2379F4?style=flat-square)
-
-</div>
+![License](https://img.shields.io/badge/License-GPL--3.0_%2F_Commercial-blue?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-### 🌡️ Medical Thermal Controller Board *(Hardware)*
+### 🎛️ [`Crystal-wave`](https://github.com/FaezBarghasa/Crystal-wave) — GPU Audio DAW Engine
+> **160K-LOC pure-Rust audio production architecture with `wgpu 30` waveform timelines.**
+- Direct `wgpu` shader integration inside `iced 0.14` canvas for high-density audio editing.
 
-> **Safety-critical multi-layer temperature controller board for medical autoclaves, ovens, and bain-maries.**
-
-- **STM32 + Embassy**: Custom PID/IMC state machine running `#![no_std]` bare-metal.
-- **Wireless Telemetry**: Dedicated ESP32 co-processor handling encrypted MQTT ingestion.
-- **Hardware Engineering**: Multi-layer high-reliability PCB designed from scratch in **Altium Designer**.
-- Compliant with IEC 62304 and thermal fail-safe shutdown standards.
-
-<div align="center">
-
-![Status](https://img.shields.io/badge/Status-🏭_Commercial_Hardware-0D47A1?style=flat-square)
-![HW](https://img.shields.io/badge/PCB-Altium_Designer-A5915F?style=flat-square)
-![FW](https://img.shields.io/badge/Firmware-Rust_STM32_no__std-000000?style=flat-square&logo=rust)
-
-</div>
+![License](https://img.shields.io/badge/License-MIT_%2F_Apache--2.0-blue?style=flat-square)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 💻 [`Oxide-Tech-IDE`](https://github.com/FaezBarghasa/Oxide-Tech-IDE) *(Developer Platform)*
+### 📐 [`oxide-eda`](https://github.com/FaezBarghasa/oxide-eda) & [`oxide-motive`](https://github.com/FaezBarghasa/oxide-motive)
+> **Rust-native PCB/schematic EDA with KiCad interop** and **industrial G-code motion simulation**.
 
-> **Tauri-based, RustRover-inspired specialized IDE for systems and embedded development.**
-
-- **Real-Time AST Visualization**: Live syntax and call-tree inspection for complex Rust codebases.
-- **Compiler Guard**: Rule-based engine for surgical, deterministic self-healing of compilation errors.
-- **Universal BYOK Router**: Bring-Your-Own-Key local/cloud AI copilot routing with zero telemetry leaks.
-- Strictly typed Tauri IPC boundaries ensuring zero frontend/backend state entanglement.
-
-<div align="center">
-
-![Status](https://img.shields.io/badge/Status-🛠️_Active_Product-FF8F00?style=flat-square)
-![Stack](https://img.shields.io/badge/Tauri_v2_%2B_Rust_%2B_React-000000?style=flat-square&logo=tauri)
-
-</div>
+![License](https://img.shields.io/badge/License-Apache--2.0_%2F_Commercial-blue?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 [`oxide-tech`](https://github.com/FaezBarghasa/oxide-tech) *(Telemetry Dashboard)*
+### 🖥️ [`Oxide-Tech-IDE`](https://github.com/FaezBarghasa/Oxide-Tech-IDE) & [`slintcn`](https://github.com/FaezBarghasa/slintcn)
+> **Tauri v2 AI-native Rust IDE** and **50+ component 60fps Slint UI kit (`my-slint-kit`)**.
 
-> **High-performance telemetry & instrument fleet monitoring platform.**
-
-- Built with **React 19**, **Tailwind CSS v4**, and **Recharts**.
-- Real-time thermal and voltage anomaly detection with instant safety threshold alerts.
-- **Bilingual Interface**: Full bidirectional English and Persian (EN/FA) RTL/LTR support.
-- Ultra-low latency websocket telemetry ingestion from edge hardware.
-
-<div align="center">
-
-![Status](https://img.shields.io/badge/Status-🚀_Production_Web-00897B?style=flat-square)
-![Stack](https://img.shields.io/badge/React_19_%2B_Tailwind_v4-38B2AC?style=flat-square)
-
-</div>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 📈 Online Data Logger *(Full-Stack IoT Pipeline)*
-
-> **End-to-end industrial telemetry system — designed, manufactured, and deployed solo.**
-
-$$\texttt{ESP32 (Bare-Metal)} \xrightarrow[\text{WiFi / MQTT}]{\text{Encrypted Stream}} \texttt{actix-web Cloud Gateway} \xrightarrow{\text{Time-Series Ingestion}} \texttt{SurrealDB Multi-Model} \xrightarrow{\text{Live WebSocket}} \texttt{Android / Desktop Dashboard}$$
-
-- Real-time sensor ingestion with automatic local non-volatile ring-buffering during network outages.
-- High-throughput multi-model storage in `SurrealDB` for live graphs and historic batch auditing.
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 </td>
 </tr>
@@ -363,146 +261,37 @@ $$\texttt{ESP32 (Bare-Metal)} \xrightarrow[\text{WiFi / MQTT}]{\text{Encrypted S
 
 ---
 
-## 🔌 Precision Embedded Drivers & UI Kits
+## 🌐 OS Internals, Networking & Enterprise Scale
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌡️ [`smt160-driver`](https://github.com/FaezBarghasa/smt160-driver) — Industrial Temperature Driver
+### 🏢 [`ERPNext_Rust`](https://github.com/FaezBarghasa/ERPNext_Rust) — 31-Crate Enterprise ERP
+> **433K-LOC Rust + TypeScript workspace modernizing ERPNext (`rust-web-land`).**
+- Covers accounting, inventory, manufacturing, HR, CRM, WMS, and Playwright parity tests.
 
-> **High-precision (0.05°C target) `#![no_std]` Rust driver for SMT160 sensors.**
-
-- **Fixed-Point Arithmetic**: Uses `fixed::types::I32F32` for deterministic math with zero floating-point jitter.
-- **Adaptive EWMA Filtering**: Dynamic exponential weighting for robust EMI noise rejection.
-- **Safety Standard Compliance**: Architected under MISRA-C and IEC 62304 safety principles.
-- **Trait-Injected HAL**: Microcontroller-agnostic via `embedded-hal` timer/capture traits.
-
-<div align="center">
-
-![Lang](https://img.shields.io/badge/Rust-100%25_no__std-000000?style=flat-square&logo=rust)
-![Precision](https://img.shields.io/badge/Precision-0.05%C2%B0C_I32F32-00897B?style=flat-square)
-
-</div>
+![License](https://img.shields.io/badge/License-MIT_%2F_Apache--2.0-blue?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎨 [`slintcn`](https://github.com/FaezBarghasa/slintcn) (`my-slint-kit`) — UI Kit for Slint
+### 🕸️ [`Oxide-mesh-net`](https://github.com/FaezBarghasa/Oxide-mesh-net) & [`rutls-workspace`](https://github.com/FaezBarghasa/rutls-workspace)
+> **Zero-config QUIC mesh VPN** (`quinn`, `rustls`, `x25519`/`ed25519`, `rkyv`) & **BoringSSL-backed `rustls` provider**.
 
-> **The "Shadcn UI" for Slint and Rust — modern, lightweight, 60fps component system.**
-
-- **50+ Polished Components**: Buttons, dialogs, charts, sliders, tabs, gauges, and data tables.
-- **Dual Personality**: Merges modern web minimalism with embedded LVGL robustness.
-- **Reactive Design Tokens**: Instant runtime dark/light theme adaptation.
-- **Strict Boundary**: Slint handles pure visual layout; Rust backend binds strictly via typed properties.
-
-<div align="center">
-
-![Lang](https://img.shields.io/badge/Slint_%2B_Rust-Component_Kit-2379F4?style=flat-square)
-![FPS](https://img.shields.io/badge/Performance-60fps_Embedded-FF6F00?style=flat-square)
-
-</div>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📟 [`lcd_2x16`](https://github.com/FaezBarghasa/lcd_2x16) — HD44780 Display Driver
-
-- Full `embedded-hal` trait implementation for classic 2×16 character LCDs.
-- Dual API: Synchronous blocking mode + **Embassy async non-blocking** mode.
-- Clean 4-bit and 8-bit bus abstraction with zero memory allocation.
-
-</td>
-<td width="50%" valign="top">
-
-### 🎵 [`mscraper`](https://github.com/FaezBarghasa/mscraper) — Cross-Platform Cyberpunk Audio
-
-- Cyberpunk-themed Android and Linux audio player & media download manager.
-- High-performance Rust backend engine (`mm-dlp`) exposed via **UniFFI**.
-- Modern Kotlin & Jetpack Compose UI with audio stream caching.
+![License](https://img.shields.io/badge/License-MIT_%2F_Apache--2.0-blue?style=flat-square)
 
 </td>
 </tr>
 </table>
 
----
-
-## 🔬 Systems Research & Microkernel Exploration
-
-> Deep source-level study and contribution to microkernels, EDA tooling, and large-scale performance optimization.
-
-<details open>
-<summary><b>🔍 Click to Expand / Collapse Systems Research Details</b></summary>
+<details>
+<summary><b>🧬 Microkernel Research: Redox OS Internals (kernel · drivers · relibc · redoxfs · ion · rmm)</b></summary>
 <br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧬 Redox OS — Microkernel Deep Dive
-
-Independent source study and exploration of the **Rust microkernel OS**:
-
-| Subsystem | Architectural Focus |
-|:---|:---|
-| `kernel` | Microkernel scheduler, syscall interface, paging |
-| `redox-rmm` | Physical memory management & page table abstractions |
-| `relibc` | POSIX-compliant C standard library in 100% Rust |
-| `netstack` | Userspace async TCP/IP network stack implementation |
-| `redoxfs` | Modern transactional filesystem architecture |
-| `ion` | Memory-safe shell syntax and pipe execution engine |
-| `zerod` / `ipcd` | Zero-copy inter-process communication mechanisms |
-
-<div align="center">
-
-![Focus](https://img.shields.io/badge/Focus-Microkernel_Purity_%26_Zero--Copy_IPC-0D47A1?style=flat-square)
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ EDA & Performance Engineering
-
-#### 📐 [`oxide-eda`](https://github.com/FaezBarghasa/oxide-eda) — AI-First EDA in Rust
-- Exploration of next-generation, memory-safe EDA tooling in Rust for schematic capture, netlist routing, and PCB layout synthesis.
-
-#### 🏢 ERPNext — High-Throughput Performance Fork
-- Large-scale Python/JS codebase performance profiling.
-- Database ORM query optimization and background job batching strategies.
-- Proves cross-domain agility navigating enterprise-scale distributed architectures.
-
-<div align="center">
-
-![Focus](https://img.shields.io/badge/Focus-Performance_Optimization_%26_Tooling-00897B?style=flat-square)
-
-</div>
-
-</td>
-</tr>
-</table>
+Active source-level study and custom branches across the **Redox OS** Rust microkernel ecosystem: `kernel` (scheduler, syscalls, paging), `drivers`, `relibc` (POSIX C stdlib in Rust), `redoxfs`, `rmm` (physical memory manager), `ion`, `orbital`, and `redox-rpm-next`.
 
 </details>
-
----
-
-## 🛡️ Deterministic Verification & Engineering Discipline
-
-```
-┌────────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│                                   DETERMINISTIC VERIFICATION MATRIX                                    │
-├──────────────────────────────┬────────────────────────────────┬────────────────────────────────────────┤
-│    Bare-Metal Memory Safety  │     Property-Based & Fuzzing   │       Agentic Evolution & CI           │
-├──────────────────────────────┼────────────────────────────────┼────────────────────────────────────────┤
-│ • Strict #![no_std] purity   │ • proptest invariant testing   │ • .evolver memory checkpointing        │
-│ • #![forbid(unsafe_code)]    │ • libfuzzer-sys packet fuzzing │ • Atomic bwrap sandboxed execution     │
-│ • Zero unwrap() in production│ • HIL simulation mock crates   │ • Spec-driven ADRs & Mermaid diagrams  │
-│ • Fixed-point I32F32 DSP math│ • QEMU automated CI pipelines  │ • Multi-modal AST & Call Graph maps    │
-└──────────────────────────────┴────────────────────────────────┴────────────────────────────────────────┘
-```
 
 ---
 
@@ -510,9 +299,9 @@ Independent source study and exploration of the **Rust microkernel OS**:
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=FaezBarghasa&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=F74C00&icon_color=2E86C1&text_color=555555&bg_color=FAFAFA&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=FaezBarghasa&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=F74C00&icon_color=2E86C1&text_color=555555&bg_color=FAFAFA&rank_icon=github" />
 &nbsp;
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FaezBarghasa&layout=compact&hide_border=true&title_color=F74C00&text_color=555555&bg_color=FAFAFA&langs_count=6&hide=c,shell,html,css,makefile,cmake" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FaezBarghasa&layout=compact&hide_border=true&title_color=F74C00&text_color=555555&bg_color=FAFAFA&langs_count=6&hide=c,shell,html,css,makefile,cmake" />
 
 <br/>
 
@@ -520,60 +309,34 @@ Independent source study and exploration of the **Rust microkernel OS**:
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=FaezBarghasa&theme=flat&no-frame=true&column=7&margin-w=6" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity Graph
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/output/github-contribution-grid-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
----
-
-## 📚 Teaching, Mentorship & Corporate Training
-
-> *"The best way to deeply understand a system is to explain it to someone else."*
-
-| Course / Workshop | Level | Target Outcomes & Modules | Delivery Format |
-|:---|:---|:---|:---|
-| 🦀 **Rust Systems Programming** | Beginner → Advanced | Borrow checker, memory safety, generics, zero-cost abstractions, FFI | 1:1 Mentorship / Corporate Team |
-| ⚡ **Embedded Rust (`no_std`)** | Intermediate → Senior | `Embassy`, `embedded-hal`, DMA zero-copy streaming, STM32 & ESP32 | Intensive Workshop / Bootcamp |
-| 🏭 **Full Embedded Product Lifecycle** | Intermediate | Altium schematic & PCB → Bare-metal firmware → Touch HMI → Deployment | Hands-On Project Based |
-| 💻 **Computer Architecture** | University / Pro | ISAs, memory hierarchies, cache lines, pipeline hazards, hardware FFI | Technical Seminar / Lecture |
-| 🤖 **Prompt Engineering & Agentic Loops**| Professional | Deterministic code generation, AST topology maps, tool integration | Corporate Workshop |
-
-Available **online** or **in-person** (Tehran / Karaj region).
-
----
-
-## 💼 Engagement & Collaboration
+## 💼 Engagement, Licensing & Press
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-### 🏗️ Engineering & Leadership
-- **Senior / Lead Embedded Systems Engineer** (Tehran on-site or Remote)
-- **Technical Co-founder / CTO** for hardware + deep-tech startups
-- **Principal Systems Architect** (Clean energy, medical instruments, industrial IoT)
-- **Embedded Rust Consulting** (Firmware rewrite, Altium PCB design, low-latency protocols)
+### 🏗️ Leadership & Architecture
+- **CTO / Principal Systems Architect** for deep-tech, robotics, AI infra, and hardware startups.
+- **Full-Stack Embedded Rust Delivery**: Altium PCB → `#![no_std]` firmware → `Slint`/`wgpu` UI → Cloud.
+- **OEM & Enterprise Licensing**: Commercial licenses available for `Oxide-Tech-LLM-Engine`, `Oxide-3d`, `r_klipp`, `Oxide-embed`, and `ERPNext_Rust`.
 
 </td>
 <td valign="top" width="50%">
 
-### 🎓 Training & Advisory
-- Corporate **Rust & Embedded Rust** bootcamps
-- **Hardware-Software boundary** consulting (DMA, FFI, Slint HMI)
-- Safety-critical architecture & code audits (MISRA-C / IEC 62304)
-- 1:1 Senior Engineering Mentorship
+### 🎓 Corporate Training & Media
+- **Corporate Bootcamps**: Embedded Rust (`no_std`, Embassy), Systems Rust, and Local AI/GraphRAG.
+- **Safety & Code Audits**: MISRA-C / IEC 62304 architecture, `proptest` & fuzzing harnesses.
+- **Press & Creator Inquiries**: Available for technical interviews, podcast deep-dives, and live benchmarks.
 
 </td>
 </tr>
@@ -589,11 +352,7 @@ Available **online** or **in-person** (Tehran / Karaj region).
 &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
 📸 **[@faez.barghasa](https://www.instagram.com/faez.barghasa/)**
 
-</div>
-
----
-
-<div align="center">
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:B7410E,100:0D1117&height=130&section=footer&animation=twinkling" width="100%" />
 
