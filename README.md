@@ -82,11 +82,11 @@ Looking for reproducible Rust benchmarks, contrarian engineering stories, or ope
 
 | Headline Hook | Repository | Measured / Verifiable Fact |
 | :--- | :--- | :--- |
-| **"99.24% AI Context Byte Reduction Offline in Rust"** | [`Oxide-embed`](https://github.com/FaezBarghasa/Oxide-embed) | `oxide-embed context ... --budget 1500` compressed `21,158` lines (`748,777 B`) to `29` lines (`5,686 B`) in `4.24s`. |
-| **"Pure-Rust LLM & QLoRA Inference Without Python"** | [`Oxide-Tech-LLM-Engine`](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine) | `85,232` LOC across CUDA, ROCm, Metal, CPU, and QLoRA/GGUF crates. |
-| **"Rewriting Klipper's Motion Engine in `no_std` Rust"** | [`r_klipp`](https://github.com/FaezBarghasa/r_klipp) | `32`-crate workspace (`34,651` LOC) with PH corner blending, Kalman MPC, and DPLL clock sync. |
+| **"99.24% AI Context Byte Reduction Offline in Rust"** | [`Oxide-embed`](https://github.com/FaezBarghasa/Oxide-embed) ([60s Demo](https://github.com/FaezBarghasa/Oxide-embed/blob/master/DEMO.md)) | `oxide-embed context ... --budget 1500` compressed `21,158` lines (`748,777 B`) to `29` lines (`5,686 B`) in `4.24s`. |
+| **"Pure-Rust LLM & QLoRA Inference Without Python"** | [`Oxide-Tech-LLM-Engine`](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine) ([60s Demo](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine/blob/master/DEMO.md)) | `85,232` LOC across CUDA, ROCm, Metal, CPU, and QLoRA/GGUF crates. |
+| **"Rewriting Klipper's Motion Engine in `no_std` Rust"** | [`r_klipp`](https://github.com/FaezBarghasa/r_klipp) ([60s Demo](https://github.com/FaezBarghasa/r_klipp/blob/master/DEMO.md)) | `32`-crate workspace (`34,651` LOC) with PH corner blending, Kalman MPC, and DPLL clock sync. |
 | **"A 1.63M-LOC Pure-Rust CAD/CAM Engine on `wgpu`"** | [`Oxide-3d`](https://github.com/FaezBarghasa/Oxide-3d) | `3,220` `.rs` files combining `iced`, `wgpu`, `rapier3d`, and `parry3d`. |
-| **"An 8-Byte Zero-Copy Audio & Control Protocol"** | [`omid`](https://github.com/FaezBarghasa/omid) | Clock-locked DMA framing + MIDI 2.0 UMP bridge + C-ABI bindings for 8 languages. |
+| **"An 8-Byte Zero-Copy Audio & Control Protocol"** | [`omid`](https://github.com/FaezBarghasa/omid) ([60s Demo](https://github.com/FaezBarghasa/omid/blob/master/DEMO.md)) | Clock-locked DMA framing + MIDI 2.0 UMP bridge + C-ABI bindings for 8 languages. |
 
 ---
 
