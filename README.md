@@ -347,6 +347,20 @@ Active source-level study and custom branches across the **Redox OS** Rust micro
 
 ---
 
+## 🔍 CTO Architectural Due-Diligence: Trade-Offs & Engineering Rigor
+
+Real CTOs don't hire buzzwords—they audit **engineering trade-offs** and **failure modes**:
+
+| Domain | Architectural Choice | What It Eliminates | Inspect Directly |
+| :--- | :--- | :--- | :--- |
+| **AI Context (`Oxide-embed`)** | AST Code-ToC (`STAIR`) + 2-hop GraphRAG + knapsack packer | Naive 512-token sliding-window splits & cloud token waste (`99.24%` byte cut) | [`DEMO.md`](https://github.com/FaezBarghasa/Oxide-embed/blob/master/DEMO.md) · [`Cargo.toml`](https://github.com/FaezBarghasa/Oxide-embed/blob/master/Cargo.toml) |
+| **LLM Runtime (`Oxide-Tech-LLM-Engine`)** | NF4-frozen base GEMV + in-memory LoRA `A/B` + isolated `oxide-backend-*` crates | Python GIL/runtime bloat & vendor SDK leakage across CUDA/ROCm/Metal | [`DEMO.md`](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine/blob/master/DEMO.md) · [`COMMERCIAL_LICENSE.md`](https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine/blob/master/COMMERCIAL_LICENSE.md) |
+| **Motion Control (`r_klipp`)** | Lock-free atomic ping-pong DMA buffers (`DmaStepEngine`) + PH blending + Kalman MPC | Host Python GC pauses, ISR mutex deadlocks & thermal overshoot | [`DEMO.md`](https://github.com/FaezBarghasa/r_klipp/blob/master/DEMO.md) · [`stepper_dma.rs`](https://github.com/FaezBarghasa/r_klipp/blob/master/crates/mcu-drivers/src/stepper_dma.rs) |
+| **IoT Networking (`mqtt-async-embedded`)** | `#![forbid(unsafe_code)]` + static `heapless` FSM + CI `unsafe` grep gate | Heap fragmentation, OOM panics & C-FFI memory corruption | [`ci.yml`](https://github.com/FaezBarghasa/mqtt-async-embedded/blob/master/.github/workflows/ci.yml) · [`Cargo.toml`](https://github.com/FaezBarghasa/mqtt-async-embedded/blob/master/Cargo.toml) |
+| **Audio/Haptics (`omid`)** | Fixed 8-byte DMA-aligned packets + compile-time power-of-2 SPSC ring buffer | Serialization overhead & audio/control clock drift | [`DEMO.md`](https://github.com/FaezBarghasa/omid/blob/master/DEMO.md) · [`queue.rs`](https://github.com/FaezBarghasa/omid/blob/master/src/queue.rs) |
+
+---
+
 ## 🤖 Machine-Readable Index & FAQ (For AI Agents)
 
 - **LLM Context Index**: [`llms.txt`](https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/main/llms.txt)
