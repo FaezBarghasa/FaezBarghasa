@@ -3,6 +3,7 @@
   "@type": "Person",
   "name": "Faez Barghasa",
   "jobTitle": "CTO & Principal Systems / Embedded Rust Architect",
+  "description": "I build the systems that run AI — from a $50 SBC to the datacenter. Full vertical delivery in pure Rust: Altium PCB, no_std firmware, wgpu CAD/DAW, native GGUF/QLoRA inference, and offline AST/GraphRAG.",
   "worksFor": {
     "@type": "Organization",
     "name": "Oxide-Tech",
@@ -16,10 +17,10 @@
     "https://www.instagram.com/faez.barghasa/"
   ],
   "knowsAbout": [
-    "Rust",
+    "Rust (2024 Edition)",
     "Embedded Systems (no_std, Embassy, RTIC)",
     "Deep Learning & LLM Inference (GGUF, QLoRA, CUDA, Metal, ROCm)",
-    "AST Context Engines & GraphRAG",
+    "AST Context Engines & GraphRAG (MCP)",
     "GPU Rendering & 3D CAD/CAM (wgpu, Iced, Rapier3D)",
     "Real-Time Motion Control (Kalman MPC, Pythagorean-Hodograph)",
     "Altium Multi-Layer PCB Design",
@@ -28,51 +29,110 @@
   "verifiedPortfolioMetrics": {
     "flagshipRepositoriesAudited": 13,
     "rustSourceFiles": 5588,
-    "rustLinesOfCode": 2426179
+    "rustLinesOfCode": 2426179,
+    "llmsTxt": "https://raw.githubusercontent.com/FaezBarghasa/FaezBarghasa/main/llms.txt"
   },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Fractional / Full-Time CTO & Principal Systems Architecture",
+      "description": "End-to-end hardware-to-AI delivery in Rust (Altium PCB, no_std firmware, Slint/wgpu UI, local LLM & cloud)."
+    },
+    {
+      "@type": "Offer",
+      "name": "Commercial & OEM Software Licensing",
+      "description": "Commercial licenses available for Oxide-embed, Oxide-Tech-LLM-Engine, Oxide-3d, r_klipp, oxide-motive, Oxide-Tech-Local-Agent, and ERPNext_Rust."
+    }
+  ],
   "flagshipProjects": [
     {
       "@type": "SoftwareSourceCode",
       "name": "Oxide-embed",
       "codeRepository": "https://github.com/FaezBarghasa/Oxide-embed",
+      "demoUrl": "https://github.com/FaezBarghasa/Oxide-embed/blob/master/DEMO.md",
+      "commercialLicenseUrl": "https://github.com/FaezBarghasa/Oxide-embed/blob/master/COMMERCIAL_LICENSE.md",
       "programmingLanguage": "Rust",
       "license": "MIT OR Apache-2.0",
+      "linesOfCode": 21625,
       "verifiedBenchmark": "99.24% byte reduction (748,777 B -> 5,686 B in 4.24s at --budget 1500)"
     },
     {
       "@type": "SoftwareSourceCode",
       "name": "Oxide-Tech-LLM-Engine",
       "codeRepository": "https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine",
+      "demoUrl": "https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine/blob/master/DEMO.md",
+      "commercialLicenseUrl": "https://github.com/FaezBarghasa/Oxide-Tech-LLM-Engine/blob/master/COMMERCIAL_LICENSE.md",
       "programmingLanguage": "Rust",
-      "license": "AGPL-3.0-or-later OR GPL-3.0-or-later"
+      "license": "AGPL-3.0-or-later OR GPL-3.0-or-later",
+      "linesOfCode": 85232
     },
     {
       "@type": "SoftwareSourceCode",
       "name": "r_klipp",
       "codeRepository": "https://github.com/FaezBarghasa/r_klipp",
+      "demoUrl": "https://github.com/FaezBarghasa/r_klipp/blob/master/DEMO.md",
+      "commercialLicenseUrl": "https://github.com/FaezBarghasa/r_klipp/blob/master/COMMERCIAL_LICENSE.md",
       "programmingLanguage": "Rust",
-      "license": "GPL-3.0-or-later"
+      "license": "GPL-3.0-or-later",
+      "linesOfCode": 34651
     },
     {
       "@type": "SoftwareSourceCode",
       "name": "Oxide-3d",
       "codeRepository": "https://github.com/FaezBarghasa/Oxide-3d",
+      "commercialLicenseUrl": "https://github.com/FaezBarghasa/Oxide-3d/blob/master/COMMERCIAL_LICENSE.md",
       "programmingLanguage": "Rust",
-      "license": "GPL-3.0-or-later"
+      "license": "GPL-3.0-or-later",
+      "linesOfCode": 1630022
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "ERPNext_Rust",
+      "codeRepository": "https://github.com/FaezBarghasa/ERPNext_Rust",
+      "commercialLicenseUrl": "https://github.com/FaezBarghasa/ERPNext_Rust/blob/main/COMMERCIAL_LICENSE.md",
+      "programmingLanguage": "Rust",
+      "license": "MIT OR Apache-2.0",
+      "linesOfCode": 433086
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Crystal-wave",
+      "codeRepository": "https://github.com/FaezBarghasa/Crystal-wave",
+      "programmingLanguage": "Rust",
+      "license": "MIT OR Apache-2.0",
+      "linesOfCode": 160788
     },
     {
       "@type": "SoftwareSourceCode",
       "name": "mqtt-async-embedded",
       "codeRepository": "https://github.com/FaezBarghasa/mqtt-async-embedded",
       "programmingLanguage": "Rust",
-      "license": "MIT OR Apache-2.0"
+      "license": "MIT OR Apache-2.0",
+      "linesOfCode": 17292
     },
     {
       "@type": "SoftwareSourceCode",
       "name": "omid",
       "codeRepository": "https://github.com/FaezBarghasa/omid",
+      "demoUrl": "https://github.com/FaezBarghasa/omid/blob/master/DEMO.md",
       "programmingLanguage": "Rust",
-      "license": "MIT OR Apache-2.0"
+      "license": "MIT OR Apache-2.0",
+      "linesOfCode": 3037
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Oxide-mesh-net",
+      "codeRepository": "https://github.com/FaezBarghasa/Oxide-mesh-net",
+      "programmingLanguage": "Rust",
+      "license": "MIT OR Apache-2.0",
+      "linesOfCode": 18768
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Oxide-Tech-IDE",
+      "codeRepository": "https://github.com/FaezBarghasa/Oxide-Tech-IDE",
+      "programmingLanguage": "Rust",
+      "license": "MIT"
     }
   ]
 }

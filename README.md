@@ -80,6 +80,17 @@ Most deep-tech companies burn months and millions coordinating 4–5 siloed team
 
 > **Verified Portfolio Scale**: **5,588 `.rs` files** and **2,426,179 lines of Rust** across 13 flagship repositories — backed by live clinical/industrial hardware deployments, commercial dual-licensing, and CI-verified codebases.
 
+### 🧪 Verify My Engineering in 3 Minutes (CTO & Agent Quick-Audit)
+
+```bash
+# 1. AI Context Engine: reproduce the 99.24% byte reduction locally
+git clone https://github.com/FaezBarghasa/Oxide-embed && cd Oxide-embed
+cargo test --workspace && cargo run -p oxide-cli -- context "STAIR retrieval" --budget 1500
+
+# 2. Zero-Copy no_std Audio/Control Protocol (passes fmt, clippy -D warnings, all tests)
+git clone https://github.com/FaezBarghasa/omid && cd omid && cargo test --all-features
+```
+
 ```mermaid
 flowchart LR
   A["Altium Schematic & Multi-Layer PCB"] --> B["no_std Embassy Firmware (STM32 / ESP32)"]
@@ -240,6 +251,7 @@ Looking for reproducible Rust benchmarks, contrarian engineering stories, or ope
 - **`smt160-driver`**: `I32F32` fixed-point duty-cycle temperature math (`0.05°C` target) + STM32 DMA capture.
 - **`GC9A01`**: Round 240×240 SPI TFT driver with `embedded-graphics-core` batched writes.
 
+[![CI](https://img.shields.io/github/actions/workflow/status/FaezBarghasa/GC9A01/ci.yml?style=flat-square&label=GC9A01%20CI)](https://github.com/FaezBarghasa/GC9A01/actions)
 ![License](https://img.shields.io/badge/License-MIT_%2F_Apache--2.0-blue?style=flat-square)
 
 </td>
